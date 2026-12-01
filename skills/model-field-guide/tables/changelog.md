@@ -4,6 +4,11 @@
 
 What moved on the coding-agent leaderboard.
 
+## 2026-12-01
+
+- New: **ZCode - GLM-5.3-Flash (Max)** at #41, index 36.8.
+- New: **ZCode - GPT-6 Luna (Max)** at #64, index 21.1.
+
 ## 2026-11-27
 
 - Antigravity CLI - Gemini 4 Argon (High): $13.67 -> $9.46 per task.
