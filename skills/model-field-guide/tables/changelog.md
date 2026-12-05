@@ -4,6 +4,10 @@
 
 What moved on the coding-agent leaderboard.
 
+## 2026-12-05
+
+- New: **GitHub Copilot - Copilot Fusion (max)** at #1, index 60.1.
+
 ## 2026-12-01
 
 - New: **ZCode - GLM-5.3-Flash (Max)** at #41, index 36.8.
