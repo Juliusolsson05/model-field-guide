@@ -4,6 +4,10 @@
 
 What moved on the coding-agent leaderboard.
 
+## 2026-12-09
+
+- New: **Muse Code - Muse Ember 1.1 (Max)** at #26, index 45.9.
+
 ## 2026-12-05
 
 - New: **GitHub Copilot - Copilot Fusion (max)** at #1, index 60.1.
@@ -333,7 +337,3 @@ What moved on the coding-agent leaderboard.
 ## 2026-09-24
 
 - New: **Claude Code - Opus 5.5 (max)** at #1, index 66.0.
-
-## 2026-09-23
-
-Initial snapshot.
