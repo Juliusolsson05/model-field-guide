@@ -4,6 +4,11 @@
 
 What moved on the coding-agent leaderboard.
 
+## 2026-12-10
+
+- New: **GitHub Copilot - MAI Code 2.1** at #12, index 53.5.
+- New: **GitHub Copilot - MAI Code 2** at #35, index 39.0.
+
 ## 2026-12-09
 
 - New: **Muse Code - Muse Ember 1.1 (Max)** at #26, index 45.9.
@@ -333,7 +338,3 @@ What moved on the coding-agent leaderboard.
 - New: **Claude Code - Sonnet 5.5 (high)** at #11, index 55.0.
 - New: **Claude Code - Sonnet 5.5 (medium)** at #18, index 45.9.
 - New: **Claude Code - Sonnet 5.5 (low)** at #22, index 42.1.
-
-## 2026-09-24
-
-- New: **Claude Code - Opus 5.5 (max)** at #1, index 66.0.
