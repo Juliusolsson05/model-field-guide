@@ -4,6 +4,16 @@
 
 What moved on the coding-agent leaderboard.
 
+## 2026-12-11
+
+- New: **Codex - GPT-6.3 Astra (Max)** at #10, index 55.3.
+- New: **Codex - GPT-6.3 Astra (High)** at #12, index 53.6.
+- New: **Codex - GPT-6.3 Astra (Xhigh)** at #13, index 53.6.
+- New: **GitHub Copilot - MAI Code 2.1 (Max)** at #15, index 53.5.
+- New: **Codex - GPT-6.3 Astra (Medium)** at #23, index 50.0.
+- New: **Codex - GPT-6.3 Astra (Low)** at #56, index 34.4.
+- Removed: GitHub Copilot - MAI Code 2.1 (was index 53.5).
+
 ## 2026-12-10
 
 - New: **GitHub Copilot - MAI Code 2.1** at #12, index 53.5.
@@ -330,11 +340,3 @@ What moved on the coding-agent leaderboard.
 - New: **Codex - GPT-6.1 Sol (high)** at #9, index 60.1.
 - New: **Codex - GPT-6.1 Sol (max)** at #10, index 60.1.
 - New: **Codex - GPT-6.1 Sol (low)** at #13, index 57.2.
-
-## 2026-09-29
-
-- New: **Claude Code - Sonnet 5.5 (max)** at #1, index 68.4.
-- New: **Claude Code - Sonnet 5.5 (xhigh)** at #3, index 62.9.
-- New: **Claude Code - Sonnet 5.5 (high)** at #11, index 55.0.
-- New: **Claude Code - Sonnet 5.5 (medium)** at #18, index 45.9.
-- New: **Claude Code - Sonnet 5.5 (low)** at #22, index 42.1.
