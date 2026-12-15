@@ -4,6 +4,11 @@
 
 What moved on the coding-agent leaderboard.
 
+## 2026-12-15
+
+- New: **DeepSeek Harness - DeepSeek V4.1 Flash 1214 (Max)** at #26, index 49.0.
+- New: **Claude Code - ERNIE 5.5 Flash Preview** at #57, index 34.4.
+
 ## 2026-12-11
 
 - New: **Codex - GPT-6.3 Astra (Max)** at #10, index 55.3.
@@ -332,11 +337,3 @@ What moved on the coding-agent leaderboard.
 ## 2026-10-01
 
 - New: **Antigravity CLI - Gemini 4 Argon (high)** at #3, index 63.8.
-
-## 2026-09-30
-
-- New: **Codex - GPT-6.1 Sol (xhigh)** at #4, index 62.9.
-- New: **Codex - GPT-6.1 Sol (medium)** at #8, index 61.4.
-- New: **Codex - GPT-6.1 Sol (high)** at #9, index 60.1.
-- New: **Codex - GPT-6.1 Sol (max)** at #10, index 60.1.
-- New: **Codex - GPT-6.1 Sol (low)** at #13, index 57.2.
