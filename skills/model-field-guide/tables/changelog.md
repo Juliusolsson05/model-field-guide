@@ -4,6 +4,17 @@
 
 What moved on the coding-agent leaderboard.
 
+## 2026-12-16
+
+- New: **DSH - DeepSeek V4.1 Flash 1214 (Max)** at #26, index 49.0.
+- New: **DSH - GLM-5.3-Flash (Max)** at #45, index 37.4.
+- New: **DSH - DeepSeek V4.1 Flash 1017 (Max)** at #47, index 36.8.
+- New: **DSH - GPT-6 Luna (Max)** at #71, index 21.9.
+- Removed: DeepSeek Harness - DeepSeek V4.1 Flash 1017 (Max) (was index 36.8).
+- Removed: DeepSeek Harness - DeepSeek V4.1 Flash 1214 (Max) (was index 49.0).
+- Removed: DeepSeek Harness - GLM-5.3-Flash (Max) (was index 37.4).
+- Removed: DeepSeek Harness - GPT-6 Luna (Max) (was index 21.9).
+
 ## 2026-12-15
 
 - New: **DeepSeek Harness - DeepSeek V4.1 Flash 1214 (Max)** at #26, index 49.0.
@@ -333,7 +344,3 @@ What moved on the coding-agent leaderboard.
 ## 2026-10-05
 
 - Index methodology changed: v1.5 -> . Scores before and after are not comparable.
-
-## 2026-10-01
-
-- New: **Antigravity CLI - Gemini 4 Argon (high)** at #3, index 63.8.
