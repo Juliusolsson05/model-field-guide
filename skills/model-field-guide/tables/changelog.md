@@ -4,6 +4,11 @@
 
 What moved on the coding-agent leaderboard.
 
+## 2026-12-17
+
+- New: **Claude Code - Claude Opus 5.5 (Medium, Default Fallback)** at #32, index 46.8.
+- New: **Claude Code - Claude Sonnet 5.5 (Medium, Default Fallback)** at #65, index 29.5.
+
 ## 2026-12-16
 
 - New: **DSH - DeepSeek V4.1 Flash 1214 (Max)** at #26, index 49.0.
@@ -340,7 +345,3 @@ What moved on the coding-agent leaderboard.
 - New: **Claude Code - Haiku 5.5 (high)** at #35, index 35.1.
 - New: **Claude Code - Haiku 5.5 (medium)** at #36, index 33.6.
 - New: **Claude Code - Haiku 5.5 (low)** at #37, index 28.2.
-
-## 2026-10-05
-
-- Index methodology changed: v1.5 -> . Scores before and after are not comparable.
