@@ -4,6 +4,17 @@
 
 What moved on the coding-agent leaderboard.
 
+## 2026-12-18
+
+- New: **Perplexity CLI - Gemini 4 Carbon (high) + Claude Opus 5.5 critic (max)** at #1, index 60.2.
+- New: **Antigravity CLI - Gemini 4 Neon (High)** at #12, index 55.2.
+- New: **Devin Fusion CLI - Gemini 4 Neon Medium + GPT-6.2 Sol High** at #25, index 52.1.
+- New: **Antigravity CLI - Gemini 4 Hydrogen (High)** at #26, index 50.4.
+- New: **DSH - DeepSeek V4.1 Flash 1214 (High)** at #37, index 46.5.
+- New: **Mistral Vibe - Mistral 5 Flash (Max)** at #42, index 43.1.
+- New: **Kimi Code CLI - Kimi K3.1 Pro (High)** at #47, index 39.1.
+- New: **Mistral Vibe - Mistral 5 Nano (Max)** at #69, index 31.3.
+
 ## 2026-12-17
 
 - New: **Claude Code - Claude Opus 5.5 (Medium, Default Fallback)** at #32, index 46.8.
@@ -336,12 +347,3 @@ What moved on the coding-agent leaderboard.
 
 - New: **Muse Code - Muse Wonder Full (max)** at #2, index 68.0.
 - New: **Muse Code - Muse Wonder (max)** at #5, index 63.5.
-
-## 2026-10-08
-
-- New: **Claude Code - Step 5 Preview** at #22, index 51.2.
-- New: **Claude Code - Haiku 5.5 (xhigh)** at #31, index 41.4.
-- New: **Claude Code - Haiku 5.5 (max)** at #34, index 36.5.
-- New: **Claude Code - Haiku 5.5 (high)** at #35, index 35.1.
-- New: **Claude Code - Haiku 5.5 (medium)** at #36, index 33.6.
-- New: **Claude Code - Haiku 5.5 (low)** at #37, index 28.2.
