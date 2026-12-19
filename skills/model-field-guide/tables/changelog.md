@@ -4,6 +4,15 @@
 
 What moved on the coding-agent leaderboard.
 
+## 2026-12-19
+
+- New: **Antigravity CLI - Gemini Helium (Xhigh)** at #27, index 50.1.
+- New: **Antigravity CLI - Gemini Helium (High)** at #37, index 46.9.
+- New: **Antigravity CLI - Gemini Helium (Medium)** at #69, index 33.8.
+- New: **Antigravity CLI - Gemini Helium (Low)** at #93, index 13.8.
+- DSH - DeepSeek V4.1 Flash 1214 (High): $0.31 -> $0.36 per task.
+- Kimi Code CLI - Kimi K3.1 Pro (High): $2.15 -> $2.5 per task.
+
 ## 2026-12-18
 
 - New: **Perplexity CLI - Gemini 4 Carbon (high) + Claude Opus 5.5 critic (max)** at #1, index 60.2.
@@ -342,8 +351,3 @@ What moved on the coding-agent leaderboard.
 ## 2026-10-15
 
 - New: **Devin Fusion CLI - Claude Opus 5.5 Max + GPT-6 Luna High** at #2, index 68.1.
-
-## 2026-10-13
-
-- New: **Muse Code - Muse Wonder Full (max)** at #2, index 68.0.
-- New: **Muse Code - Muse Wonder (max)** at #5, index 63.5.
