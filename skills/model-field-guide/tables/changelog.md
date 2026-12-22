@@ -4,6 +4,25 @@
 
 What moved on the coding-agent leaderboard.
 
+## 2026-12-22
+
+- New: **Claude Code - Claude Opus 5.6 (Max, Default Fallback)** at #3, index 59.8.
+- New: **Claude Code - Claude Opus 5.6 (Xhigh, Default Fallback)** at #4, index 59.7.
+- New: **Claude Code - Claude Opus 5.6 (High, Default Fallback)** at #6, index 58.7.
+- New: **Claude Code - Claude Opus 5.6 (Medium, Default Fallback)** at #11, index 57.6.
+- New: **Claude Code - Claude Opus 5.6 (Low, Default Fallback)** at #12, index 57.5.
+- New: **Claude Code - Claude Sonnet 5.6 (Max, Default Fallback)** at #13, index 57.3.
+- New: **Claude Code - Claude Sonnet 5.6 (Xhigh, Default Fallback)** at #14, index 57.2.
+- New: **Claude Code - Claude Sonnet 5.6 (High, Default Fallback)** at #21, index 53.6.
+- New: **Claude Code - SubQ Savant 1.5** at #34, index 51.3.
+- New: **Claude Code - Claude Sonnet 5.6 (Medium, Default Fallback)** at #36, index 50.2.
+- New: **Kimi Code CLI - Kimi K3.1 Pro (Max)** at #44, index 48.6.
+- New: **Claude Code - Claude Sonnet 5.6 (Low, Default Fallback)** at #45, index 48.5.
+- New: **Bob Shell - GLM-5.3-Flash (Max)** at #68, index 37.1.
+- New: **Bob Shell - GPT-6 Luna (Max)** at #100, index 21.1.
+- Removed: Kimi Code CLI - Kimi K3.1 Pro (was index 48.6).
+- Mirror - Beam 1.0: $0.31 -> $0.37 per task.
+
 ## 2026-12-20
 
 - New: **Muse Code - Muse Glimmer 1.5 (Xhigh)** at #63, index 35.8.
@@ -347,7 +366,3 @@ What moved on the coding-agent leaderboard.
 ## 2026-10-17
 
 - New: **Mirror - Beam 1.0** at #42, index 27.7.
-
-## 2026-10-16
-
-- New: **Muse Code - Muse Spark Open (xhigh)** at #35, index 41.2.
