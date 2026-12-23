@@ -82,7 +82,7 @@ Each row is an agent product running one model at one effort level. The index is
 | 72 | ZCode | GLM-5.3-Flash (Max) *(alt config)* | **36.8** | n/a | 38.4 | 54.6 | $0.54 | 46 | 0.0% |
 | 73 | Devin CLI | GLM-5.3-Flash *(alt config)* | **36.4** | n/a | 36.4 | 54.6 | $0.91 | 45 | 0.0% |
 | 74 | Claude Code | Step 5 Preview *(alt config)* | **35.8** | n/a | 30.3 | 58.6 | $5.99 | 60 | 0.0% |
-| 75 | Muse Code | Muse Glimmer 1.5 (Xhigh) | **35.8** | n/a | 28.3 | 54.3 | n/a | 35 | 0.0% |
+| 75 | Muse Code | Muse Glimmer 1.5 (Xhigh) | **35.8** | n/a | 28.3 | 54.3 | $2.25 | 35 | 0.0% |
 | 76 | Codex | GPT-6.2 Astra (Low) *(alt config)* | **35.6** | n/a | 43.9 | 36.3 | $0.70 | 8 | 0.5% |
 | 77 | Grok Build | GLM-5.3-Flash (Max) *(alt config)* | **35.4** | n/a | 33.3 | 56.5 | $0.59 | 119 | 0.0% |
 | 78 | GitHub Copilot | GLM-5.3-Flash (Max) *(alt config)* | **35.2** | n/a | 35.9 | 54.6 | $0.47 | 79 | 0.0% |
