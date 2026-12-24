@@ -4,6 +4,12 @@
 
 What moved on the coding-agent leaderboard.
 
+## 2026-12-24
+
+- Mistral Vibe - Mistral 5 Flash (Max): index 43.1 -> 47.5 (now #48).
+- Mistral Vibe - Mistral 5 Nano (Max): index 31.3 -> 41.7 (now #56).
+- Mistral Vibe - Mistral 5 Nano (Max): $0.35 -> $0.42 per task.
+
 ## 2026-12-22
 
 - New: **Claude Code - Claude Opus 5.6 (Max, Default Fallback)** at #3, index 59.8.
@@ -362,7 +368,3 @@ What moved on the coding-agent leaderboard.
 ## 2026-10-21
 
 - Codex - DeepSeek V4 Flash 0731 (max): $0.09 -> $0.08 per task.
-
-## 2026-10-17
-
-- New: **Mirror - Beam 1.0** at #42, index 27.7.
