@@ -80,7 +80,7 @@ Each row is an agent product running one model at one effort level. The index is
 | 70 | DSH | DeepSeek V4.1 Flash 1017 (Max) *(alt config)* | **36.8** | n/a | 28.3 | 61.6 | $0.32 | 31 | 0.0% |
 | 71 | Mistral Vibe | GLM-5.3-Flash (Max) *(alt config)* | **36.8** | n/a | 34.3 | 57.3 | $0.38 | 100 | 0.0% |
 | 72 | Muse Code | Muse Spark 1.3 (Max) *(alt config)* | **36.8** | n/a | 29.8 | 58.6 | $4.34 | 24 | 0.0% |
-| 73 | ZCode | GLM-5.3-Flash (Max) *(alt config)* | **36.8** | n/a | 38.4 | 54.6 | $0.54 | 46 | 0.0% |
+| 73 | ZCode | GLM-5.3-Flash (Max) *(alt config)* | **36.8** | n/a | 38.4 | 54.6 | $0.55 | 46 | 0.0% |
 | 74 | Devin CLI | GLM-5.3-Flash *(alt config)* | **36.4** | n/a | 36.4 | 54.6 | $0.91 | 45 | 0.0% |
 | 75 | Claude Code | Step 5 Preview *(alt config)* | **35.8** | n/a | 30.3 | 58.6 | $5.99 | 60 | 0.0% |
 | 76 | Muse Code | Muse Glimmer 1.5 (Xhigh) | **35.8** | n/a | 28.3 | 54.3 | $2.25 | 35 | 0.0% |
