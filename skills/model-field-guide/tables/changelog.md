@@ -4,6 +4,27 @@
 
 What moved on the coding-agent leaderboard.
 
+## 2026-12-27
+
+- Antigravity CLI - Gemini 4 Neon (Xhigh): $6.86 -> $9.96 per task.
+- Claude Code - GLM-5.3-Flash (Max): $0.58 -> $0.86 per task.
+- OpenCode - GLM-5.3-Flash (Max): $0.6 -> $0.92 per task.
+- mini-swe-agent - GLM-5.3-Flash (Max): $0.65 -> $1.0 per task.
+- Kimi Code CLI - GLM-5.3-Flash (Max): $0.56 -> $0.83 per task.
+- DSH - GLM-5.3-Flash (Max): $0.7 -> $1.08 per task.
+- Bob Shell - GLM-5.3-Flash (Max): $0.67 -> $1.02 per task.
+- Mistral Vibe - GLM-5.3-Flash (Max): $0.38 -> $0.57 per task.
+- ZCode - GLM-5.3-Flash (Max): $0.55 -> $0.83 per task.
+- Devin CLI - GLM-5.3-Flash: $0.91 -> $1.4 per task.
+- Grok Build - GLM-5.3-Flash (Max): $0.59 -> $0.9 per task.
+- GitHub Copilot - GLM-5.3-Flash (Max): $0.47 -> $0.72 per task.
+- Qwen Code - GLM-5.3-Flash (Max): $0.54 -> $0.83 per task.
+- Muse Code - GLM-5.3-Flash (Max): $0.8 -> $1.21 per task.
+- Pi - GLM-5.3-Flash (Max): $0.41 -> $0.63 per task.
+- Codex - GLM-5.3-Flash (Max): $0.59 -> $0.93 per task.
+- Mirror - Beam 1.0: $0.37 -> $0.29 per task.
+- Antigravity CLI - Gemini Helium (Low): $0.22 -> $0.3 per task.
+
 ## 2026-12-24
 
 - Mistral Vibe - Mistral 5 Flash (Max): index 43.1 -> 47.5 (now #48).
@@ -364,7 +385,3 @@ What moved on the coding-agent leaderboard.
 ## 2026-10-22
 
 - Muse Code - Muse Spark 1.3 (max): $3.83 -> $3.39 per task.
-
-## 2026-10-21
-
-- Codex - DeepSeek V4 Flash 0731 (max): $0.09 -> $0.08 per task.

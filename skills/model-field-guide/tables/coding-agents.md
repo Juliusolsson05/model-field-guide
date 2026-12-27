@@ -12,7 +12,7 @@ Each row is an agent product running one model at one effort level. The index is
 | 2 | GitHub Copilot | Copilot Fusion (max) | **60.1** | n/a | 71.2 | 63.4 | $4.13 | 30 | 0.0% |
 | 3 | Claude Code | Claude Opus 5.6 (Max, Default Fallback) | **59.8** | n/a | 68.7 | 57.5 | $10.92 | 65 | 6.7% |
 | 4 | Claude Code | Claude Opus 5.6 (Xhigh, Default Fallback) *(alt config)* | **59.7** | n/a | 66.7 | 58.1 | $3.11 | 24 | 6.0% |
-| 5 | Antigravity CLI | Gemini 4 Neon (Xhigh) | **58.8** | n/a | 65.7 | 67.7 | $6.86 | 30 | 0.0% |
+| 5 | Antigravity CLI | Gemini 4 Neon (Xhigh) | **58.8** | n/a | 65.7 | 67.7 | $9.96 | 30 | 0.0% |
 | 6 | Claude Code | Claude Opus 5.6 (High, Default Fallback) *(alt config)* | **58.7** | n/a | 64.6 | 57.8 | $2.06 | 18 | 6.0% |
 | 7 | Claude Code | Claude Fable 5.2 (Xhigh, Default Fallback) | **58.5** | n/a | 64.1 | 62.1 | $15.47 | 53 | 6.2% |
 | 8 | Devin Fusion CLI | Claude Opus 5.5 Max + GPT-6 Luna High | **58.4** | n/a | 62.6 | 68.3 | $8.75 | 55 | 9.4% |
@@ -70,34 +70,34 @@ Each row is an agent product running one model at one effort level. The index is
 | 60 | Muse Code | Muse Ember (Max) *(alt config)* | **39.7** | n/a | 43.4 | 54.8 | $0.22 | 20 | 0.0% |
 | 61 | Kimi Code CLI | Kimi K3.1 Pro (High) *(alt config)* | **39.1** | n/a | 42.9 | 57.3 | $2.50 | 23 | 0.0% |
 | 62 | GitHub Copilot | MAI Code 2 *(alt config)* *(unavailable)* | **39.0** | n/a | 26.8 | 56.5 | $0.50 | 35 | 0.0% |
-| 63 | Claude Code | GLM-5.3-Flash (Max) *(alt config)* | **38.9** | n/a | 42.4 | 55.6 | $0.58 | 68 | 0.0% |
-| 64 | OpenCode | GLM-5.3-Flash (Max) *(alt config)* | **38.5** | n/a | 40.9 | 55.4 | $0.60 | 73 | 0.0% |
-| 65 | mini-swe-agent | GLM-5.3-Flash (Max) *(alt config)* | **37.9** | n/a | 40.9 | 56.7 | $0.65 | 96 | 0.0% |
-| 66 | Kimi Code CLI | GLM-5.3-Flash (Max) *(alt config)* | **37.5** | n/a | 37.9 | 55.9 | $0.56 | 74 | 0.0% |
-| 67 | DSH | GLM-5.3-Flash (Max) *(alt config)* | **37.4** | n/a | 36.9 | 57.3 | $0.70 | 64 | 0.0% |
+| 63 | Claude Code | GLM-5.3-Flash (Max) *(alt config)* | **38.9** | n/a | 42.4 | 55.6 | $0.86 | 68 | 0.0% |
+| 64 | OpenCode | GLM-5.3-Flash (Max) *(alt config)* | **38.5** | n/a | 40.9 | 55.4 | $0.92 | 73 | 0.0% |
+| 65 | mini-swe-agent | GLM-5.3-Flash (Max) *(alt config)* | **37.9** | n/a | 40.9 | 56.7 | $1.00 | 96 | 0.0% |
+| 66 | Kimi Code CLI | GLM-5.3-Flash (Max) *(alt config)* | **37.5** | n/a | 37.9 | 55.9 | $0.83 | 74 | 0.0% |
+| 67 | DSH | GLM-5.3-Flash (Max) *(alt config)* | **37.4** | n/a | 36.9 | 57.3 | $1.08 | 64 | 0.0% |
 | 68 | Codex | GPT-6.2 Sol (Low) *(alt config)* | **37.2** | n/a | 40.9 | 42.5 | $0.33 | 7 | 0.5% |
-| 69 | Bob Shell | GLM-5.3-Flash (Max) *(alt config)* | **37.1** | n/a | 37.4 | 57.5 | $0.67 | 42 | 0.0% |
+| 69 | Bob Shell | GLM-5.3-Flash (Max) *(alt config)* | **37.1** | n/a | 37.4 | 57.5 | $1.02 | 42 | 0.0% |
 | 70 | DSH | DeepSeek V4.1 Flash 1017 (Max) *(alt config)* | **36.8** | n/a | 28.3 | 61.6 | $0.32 | 31 | 0.0% |
-| 71 | Mistral Vibe | GLM-5.3-Flash (Max) *(alt config)* | **36.8** | n/a | 34.3 | 57.3 | $0.38 | 100 | 0.0% |
+| 71 | Mistral Vibe | GLM-5.3-Flash (Max) *(alt config)* | **36.8** | n/a | 34.3 | 57.3 | $0.57 | 100 | 0.0% |
 | 72 | Muse Code | Muse Spark 1.3 (Max) *(alt config)* | **36.8** | n/a | 29.8 | 58.6 | $4.34 | 24 | 0.0% |
-| 73 | ZCode | GLM-5.3-Flash (Max) *(alt config)* | **36.8** | n/a | 38.4 | 54.6 | $0.55 | 46 | 0.0% |
-| 74 | Devin CLI | GLM-5.3-Flash *(alt config)* | **36.4** | n/a | 36.4 | 54.6 | $0.91 | 45 | 0.0% |
+| 73 | ZCode | GLM-5.3-Flash (Max) *(alt config)* | **36.8** | n/a | 38.4 | 54.6 | $0.83 | 46 | 0.0% |
+| 74 | Devin CLI | GLM-5.3-Flash *(alt config)* | **36.4** | n/a | 36.4 | 54.6 | $1.40 | 45 | 0.0% |
 | 75 | Claude Code | Step 5 Preview *(alt config)* | **35.8** | n/a | 30.3 | 58.6 | $5.99 | 60 | 0.0% |
 | 76 | Muse Code | Muse Glimmer 1.5 (Xhigh) | **35.8** | n/a | 28.3 | 54.3 | $2.25 | 35 | 0.0% |
 | 77 | Codex | GPT-6.2 Astra (Low) *(alt config)* | **35.6** | n/a | 43.9 | 36.3 | $0.70 | 8 | 0.5% |
-| 78 | Grok Build | GLM-5.3-Flash (Max) *(alt config)* | **35.4** | n/a | 33.3 | 56.5 | $0.59 | 119 | 0.0% |
-| 79 | GitHub Copilot | GLM-5.3-Flash (Max) *(alt config)* | **35.2** | n/a | 35.9 | 54.6 | $0.47 | 79 | 0.0% |
-| 80 | Qwen Code | GLM-5.3-Flash (Max) *(alt config)* | **34.7** | n/a | 32.8 | 54.6 | $0.54 | 88 | 0.0% |
+| 78 | Grok Build | GLM-5.3-Flash (Max) *(alt config)* | **35.4** | n/a | 33.3 | 56.5 | $0.90 | 119 | 0.0% |
+| 79 | GitHub Copilot | GLM-5.3-Flash (Max) *(alt config)* | **35.2** | n/a | 35.9 | 54.6 | $0.72 | 79 | 0.0% |
+| 80 | Qwen Code | GLM-5.3-Flash (Max) *(alt config)* | **34.7** | n/a | 32.8 | 54.6 | $0.83 | 88 | 0.0% |
 | 81 | Claude Code | ERNIE 5.5 Flash Preview *(alt config)* | **34.4** | n/a | 37.9 | 54.8 | $15.47 | 32 | 0.0% |
 | 82 | Codex | GPT-6.3 Astra (Low) *(alt config)* | **34.4** | n/a | 43.9 | 32.8 | $0.52 | 6 | 0.6% |
 | 83 | Antigravity CLI | Gemini Helium (Medium) *(alt config)* | **33.8** | n/a | 47.0 | 30.6 | $0.63 | 8 | 0.3% |
 | 84 | Claude Code | Qwen3.8 Max *(alt config)* | **32.7** | n/a | 17.2 | 56.2 | $4.03 | 81 | 0.0% |
-| 85 | Muse Code | GLM-5.3-Flash (Max) *(alt config)* | **32.4** | n/a | 28.8 | 51.1 | $0.80 | 86 | 0.0% |
-| 86 | Pi | GLM-5.3-Flash (Max) *(alt config)* | **29.8** | n/a | 26.8 | 47.3 | $0.41 | 58 | 0.0% |
+| 85 | Muse Code | GLM-5.3-Flash (Max) *(alt config)* | **32.4** | n/a | 28.8 | 51.1 | $1.21 | 86 | 0.0% |
+| 86 | Pi | GLM-5.3-Flash (Max) *(alt config)* | **29.8** | n/a | 26.8 | 47.3 | $0.63 | 58 | 0.0% |
 | 87 | Claude Code | Claude Haiku 5.5 (Max) *(alt config)* | **29.6** | n/a | 31.8 | 33.9 | $2.25 | 77 | 0.5% |
 | 88 | Mistral Vibe | Mistral Large 4 (Medium) *(alt config)* | **29.6** | n/a | 26.3 | 44.6 | $1.02 | 43 | 0.0% |
 | 89 | Claude Code | Claude Sonnet 5.5 (Medium, Default Fallback) *(alt config)* | **29.5** | n/a | 33.8 | 42.5 | $0.63 | 11 | 0.5% |
-| 90 | Codex | GLM-5.3-Flash (Max) *(alt config)* | **27.8** | n/a | 21.7 | 46.5 | $0.59 | 92 | 0.0% |
+| 90 | Codex | GLM-5.3-Flash (Max) *(alt config)* | **27.8** | n/a | 21.7 | 46.5 | $0.93 | 92 | 0.0% |
 | 91 | Codex | GPT-6 Luna (Max) *(alt config)* | **25.9** | n/a | 15.2 | 38.4 | $0.19 | 24 | 0.0% |
 | 92 | mini-swe-agent | GPT-6 Luna (Max) *(alt config)* | **25.1** | n/a | 14.1 | 37.1 | $0.16 | 24 | 0.0% |
 | 93 | Grok Build | GPT-6 Luna (Max) *(alt config)* | **24.8** | n/a | 16.7 | 36.8 | $0.28 | 26 | 0.0% |
@@ -113,8 +113,8 @@ Each row is an agent product running one model at one effort level. The index is
 | 103 | Kimi Code CLI | GPT-6 Luna (Max) *(alt config)* | **20.4** | n/a | 14.6 | 24.2 | $0.34 | 45 | 0.0% |
 | 104 | Devin CLI | GPT-6 Luna (Max) *(alt config)* | **18.0** | n/a | 13.1 | 20.2 | $0.20 | 22 | 0.0% |
 | 105 | Qwen Code | GPT-6 Luna (Max) *(alt config)* | **17.2** | n/a | 11.6 | 22.3 | $0.17 | 31 | 0.0% |
-| 106 | Mirror | Beam 1.0 *(alt config)* | **15.5** | n/a | 4.0 | 37.6 | $0.37 | 40 | 0.0% |
-| 107 | Antigravity CLI | Gemini Helium (Low) *(alt config)* | **13.8** | n/a | 13.6 | 19.1 | $0.22 | 4 | 0.3% |
+| 106 | Mirror | Beam 1.0 *(alt config)* | **15.5** | n/a | 4.0 | 37.6 | $0.29 | 40 | 0.0% |
+| 107 | Antigravity CLI | Gemini Helium (Low) *(alt config)* | **13.8** | n/a | 13.6 | 19.1 | $0.30 | 4 | 0.3% |
 
 ## Best score for the money
 
